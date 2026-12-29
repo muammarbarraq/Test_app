@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Raw Open Food Facts dumps (rebuild locally; too large for GitHub)
+*.parquet
+data/food.parquet
+data/off_enriched_full.parquet
+data/off_expiry_full.duckdb
+
+# Local / OS
+.DS_Store
+.idea/
+.vscode/
+*.log
+assets/tmp_barcode*

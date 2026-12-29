@@ -1,0 +1,20 @@
+{
+  "source_url": "https://huggingface.co/datasets/openfoodfacts/product-database/resolve/main/food.parquet",
+  "reference_date": "2026-12-29",
+  "raw_parquet_size_bytes": 7903890490,
+  "raw_row_count": 4884596,
+  "enriched_row_count": 4884596,
+  "waste_risk_rate": 0.463908,
+  "total_inventory_at_risk_usd_simulated": 903868717.15,
+  "full_db_size_mb": 356.0,
+  "enriched_parquet_size_mb": 222.72,
+  "app_db_catalog_rows": 252000,
+  "app_db_size_mb": 13.38,
+  "schema_notes": {
+    "product_name": "Extracted from LIST<STRUCT(lang, text)> prioritizing main -> en -> first element",
+    "storage_conditions": "Absent in Hugging Face food.parquet; derived deterministically from shelf_life_class",
+    "ecoscore_grade": "Aliased from environmental_score_grade in the current OFF Parquet schema",
+    "operational_columns": "SIMULATED deterministically per product code using category shelf-life rules"
+  },
+  "elapsed_seconds": 12.0
+}

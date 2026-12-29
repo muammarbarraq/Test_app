@@ -1,0 +1,459 @@
+{
+  "dataset_rows_total": 4884596,
+  "train_rows": 3906683,
+  "test_rows": 977913,
+  "anti_leakage_policy": "Task A (Waste Risk Classification) menggunakan 15 fitur hulu observable dan TIDAK menggunakan actual_remaining_shelf_life maupun inventory_at_risk_usd. Task B (Dynamic Shelf-Life Regression) hanya menggunakan 11 fitur produk & lingkungan penyimpanan dan TIDAK menggunakan waste_risk_flag.",
+  "classification": {
+    "lightgbm": {
+      "roc_auc": 0.99797,
+      "pr_auc": 0.99771,
+      "f1": 0.97244,
+      "precision": 0.97334,
+      "recall": 0.97154,
+      "accuracy": 0.97448,
+      "log_loss": 0.05772,
+      "roc_curve_sample": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0005,
+          0.0012,
+          0.0018,
+          0.0025,
+          0.0031,
+          0.0038,
+          0.0045,
+          0.0052,
+          0.0059,
+          0.0067,
+          0.0075,
+          0.0083,
+          0.0091,
+          0.0099,
+          0.0108,
+          0.0116,
+          0.0125,
+          0.0134,
+          0.0143,
+          0.0153,
+          0.0162,
+          0.0172,
+          0.0182,
+          0.0192,
+          0.0202,
+          0.0213,
+          0.0225,
+          0.0236,
+          0.0248,
+          0.0261,
+          0.0275,
+          0.0289,
+          0.0304,
+          0.0318,
+          0.0334,
+          0.035,
+          0.0366,
+          0.0384,
+          0.0402,
+          0.0421,
+          0.0441,
+          0.0461,
+          0.0483,
+          0.0507,
+          0.0531,
+          0.0558,
+          0.0586,
+          0.0618,
+          0.0649,
+          0.0687,
+          0.0731,
+          0.0775,
+          0.0832,
+          0.0896,
+          0.097,
+          0.1078,
+          0.1282,
+          0.9834
+        ],
+        "tpr": [
+          0.0,
+          0.1801,
+          0.6292,
+          0.8824,
+          0.8954,
+          0.9044,
+          0.9117,
+          0.9174,
+          0.9227,
+          0.9268,
+          0.9305,
+          0.9339,
+          0.9371,
+          0.9403,
+          0.9429,
+          0.9454,
+          0.9477,
+          0.95,
+          0.9523,
+          0.9545,
+          0.9564,
+          0.9582,
+          0.9599,
+          0.9616,
+          0.9632,
+          0.9648,
+          0.9663,
+          0.9678,
+          0.9694,
+          0.9709,
+          0.9721,
+          0.9734,
+          0.9746,
+          0.9758,
+          0.977,
+          0.9782,
+          0.9794,
+          0.9805,
+          0.9815,
+          0.9825,
+          0.9836,
+          0.9846,
+          0.9856,
+          0.9866,
+          0.9875,
+          0.9885,
+          0.9894,
+          0.9903,
+          0.9911,
+          0.992,
+          0.9929,
+          0.9937,
+          0.9945,
+          0.9953,
+          0.9961,
+          0.9968,
+          0.9976,
+          0.9983,
+          0.999,
+          0.9997,
+          1.0
+        ]
+      }
+    },
+    "pytorch_mlp": {
+      "roc_auc": 0.99776,
+      "pr_auc": 0.99748,
+      "f1": 0.97168,
+      "precision": 0.9726,
+      "recall": 0.97075,
+      "accuracy": 0.97377,
+      "log_loss": 0.06127,
+      "roc_curve_sample": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0001,
+          0.0006,
+          0.0021,
+          0.0038,
+          0.0058,
+          0.0079,
+          0.0101,
+          0.0125,
+          0.015,
+          0.0178,
+          0.0207,
+          0.0238,
+          0.0274,
+          0.0316,
+          0.0362,
+          0.0413,
+          0.0472,
+          0.054,
+          0.0618,
+          0.0719,
+          0.0849,
+          0.1036,
+          0.1565,
+          0.3211,
+          0.374,
+          0.4216,
+          0.4652,
+          0.4962,
+          0.524,
+          0.5501,
+          0.5775,
+          0.6037,
+          0.6304,
+          0.6589,
+          0.6864,
+          0.7141,
+          0.7428,
+          0.7737,
+          0.8037,
+          0.8362,
+          0.8709,
+          0.9126,
+          0.9828
+        ],
+        "tpr": [
+          0.0,
+          0.3945,
+          0.5137,
+          0.5717,
+          0.61,
+          0.6375,
+          0.659,
+          0.6754,
+          0.6893,
+          0.7015,
+          0.7128,
+          0.7238,
+          0.7344,
+          0.7453,
+          0.7568,
+          0.769,
+          0.7835,
+          0.8011,
+          0.8283,
+          0.8696,
+          0.8991,
+          0.9168,
+          0.9289,
+          0.9385,
+          0.9463,
+          0.9524,
+          0.9581,
+          0.9629,
+          0.9671,
+          0.971,
+          0.9746,
+          0.9779,
+          0.9809,
+          0.9838,
+          0.9864,
+          0.989,
+          0.9915,
+          0.9938,
+          0.9959,
+          0.998,
+          0.9998,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "pytorch_history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.14391,
+        "sec": 10.7
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.0866,
+        "sec": 11.2
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.07703,
+        "sec": 10.9
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.07171,
+        "sec": 11.4
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.06892,
+        "sec": 11.5
+      }
+    ],
+    "shap_importance": [
+      {
+        "feature": "days_to_expire",
+        "mean_abs_shap": 6.40786
+      },
+      {
+        "feature": "stock_to_velocity_days",
+        "mean_abs_shap": 3.05998
+      },
+      {
+        "feature": "daily_sales_velocity",
+        "mean_abs_shap": 0.51227
+      },
+      {
+        "feature": "temp_deviation_c",
+        "mean_abs_shap": 0.41234
+      },
+      {
+        "feature": "current_stock",
+        "mean_abs_shap": 0.36086
+      },
+      {
+        "feature": "shelf_life_class",
+        "mean_abs_shap": 0.30315
+      },
+      {
+        "feature": "humidity_pct",
+        "mean_abs_shap": 0.26577
+      },
+      {
+        "feature": "storage_temp_c",
+        "mean_abs_shap": 0.06822
+      },
+      {
+        "feature": "additives_n",
+        "mean_abs_shap": 0.04425
+      },
+      {
+        "feature": "packaging_tier",
+        "mean_abs_shap": 0.0413
+      },
+      {
+        "feature": "country_top",
+        "mean_abs_shap": 0.01084
+      },
+      {
+        "feature": "storage_conditions",
+        "mean_abs_shap": 0.00887
+      },
+      {
+        "feature": "ecoscore_grade",
+        "mean_abs_shap": 0.00646
+      },
+      {
+        "feature": "unit_cost",
+        "mean_abs_shap": 0.00512
+      },
+      {
+        "feature": "nutriscore_grade",
+        "mean_abs_shap": 0.00283
+      }
+    ]
+  },
+  "regression": {
+    "lightgbm": {
+      "mae_days": 3.7987,
+      "rmse_days": 5.9453,
+      "r2": 0.98518,
+      "median_ae_days": 2.0687
+    },
+    "pytorch_mlp": {
+      "mae_days": 3.987,
+      "rmse_days": 5.9591,
+      "r2": 0.98511,
+      "median_ae_days": 2.1302
+    },
+    "pytorch_history": [
+      {
+        "epoch": 1,
+        "train_loss": 199.24901,
+        "sec": 9.9
+      },
+      {
+        "epoch": 2,
+        "train_loss": 26.49004,
+        "sec": 9.9
+      },
+      {
+        "epoch": 3,
+        "train_loss": 14.63184,
+        "sec": 10.8
+      },
+      {
+        "epoch": 4,
+        "train_loss": 14.24925,
+        "sec": 10.1
+      },
+      {
+        "epoch": 5,
+        "train_loss": 14.1321,
+        "sec": 9.9
+      }
+    ],
+    "shap_importance": [
+      {
+        "feature": "days_to_expire",
+        "mean_abs_shap": 38.16788
+      },
+      {
+        "feature": "temp_deviation_c",
+        "mean_abs_shap": 3.2572
+      },
+      {
+        "feature": "shelf_life_class",
+        "mean_abs_shap": 1.67392
+      },
+      {
+        "feature": "storage_temp_c",
+        "mean_abs_shap": 1.14485
+      },
+      {
+        "feature": "humidity_pct",
+        "mean_abs_shap": 1.12809
+      },
+      {
+        "feature": "storage_conditions",
+        "mean_abs_shap": 0.51646
+      },
+      {
+        "feature": "additives_n",
+        "mean_abs_shap": 0.22758
+      },
+      {
+        "feature": "packaging_tier",
+        "mean_abs_shap": 0.19934
+      },
+      {
+        "feature": "nutriscore_grade",
+        "mean_abs_shap": 0.01625
+      },
+      {
+        "feature": "country_top",
+        "mean_abs_shap": 0.00965
+      },
+      {
+        "feature": "ecoscore_grade",
+        "mean_abs_shap": 0.00625
+      }
+    ]
+  },
+  "elapsed_seconds": 185.5
+}
